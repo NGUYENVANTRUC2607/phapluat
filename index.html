@@ -1,0 +1,191 @@
+<html>
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Document</title>
+      <link rel="stylesheet" href="style.css" />
+      <script src="javascript.js"></script>
+    </head>
+    <body>
+      <div class="layout">
+        <div>
+          <img src="./picture/logoluat.png" alt="" class="logo" />
+        </div>
+        <div class="main">
+          <div class="con">Nóng</div>
+          <div class="con">Mới</div>
+          <div class="con">Pháp Luật</div>
+          <div class="con">Chính Sách Pháp Luật</div>
+          <div class="con">Liên Hệ</div>
+        </div>
+      </div>
+      <hr />
+      <div class="add-news-box">
+        <h3>Thêm Tin Mới</h3>
+        <input type="text" id="tieude" placeholder="Nhập tiêu đề tin..." />
+        <input
+          type="text"
+          id="noidung"
+          placeholder="Nhập nội dung tóm tắt..."
+        />
+
+        <!-- Combobox chọn ảnh -->
+        <select id="hinhanh">
+          <option value="">-- Chọn ảnh --</option>
+          <option value="./picture/ditu.png">Địa đồ</option>
+          <option value="./picture/vientruong.png">Viện trưởng</option>
+          <option value="./picture/luadao.png">Lừa đảo</option>
+          <option value="./picture/ngan98.png">Ngân 98</option>
+          <option value="./picture/binhgold.png">Bình Gold</option>
+          <option value="./picture/thanh.png">Thanh</option>
+          <option value="./picture/luongbangquang.png">Lương Bằng Quang</option>
+          <option value="./picture/ltt.png">LTT</option>
+        </select>
+
+        <button onclick="themTin()">Thêm Tin</button>
+      </div>
+
+      <main class="content">
+        <section class="anntt">
+          <h2>AN NINH TRẬT TỰ</h2>
+
+          <div class="news-list">
+            <div class="news">
+              <img src="./picture/ditu.png" />
+              <div>
+                <h3>
+                  Triệt xóa đường dây lừa đảo chiếm đoạt hàng chục tỷ đồng
+                </h3>
+                Ngày 26/11/2025, Phòng An ninh mạng và phòng, chống tội phạm sử
+                dụng công nghệ cao, Công an thành phố Đà Nẵng cho biết vừa triệt
+                xóa thành công đường dây lừa đảo chiếm đoạt tài sản bằng
+              </div>
+            </div>
+
+            <div class="news">
+              <img src="./picture/vientruong.png" />
+              <div>
+                <h3>Khởi tố nguyên Phó Viện trưởng Viện pháp y tâm thần</h3>
+                Liên quan đến vụ án chạy kết luận tâm thần, đưa hối lộ tại Viện
+                Pháp y tâm thần Trung ương, ngày 14/11/2025, Cơ quan Cảnh sát
+                điều tra Công an TP Hà Nội đã ra Quyết định khởi tố bị can, lệnh
+              </div>
+            </div>
+
+            <div class="news">
+              <img src="./picture/luadao.png" />
+              <div>
+                <h3>Nghệ An: Công an xã Đại Đồng ngăn chặn lừa đảo online</h3>
+                Chỉ trong thời gian ngắn của tháng 11/2025, Công an xã Đại Đồng,
+                tỉnh Nghệ An đã kịp thời ngăn chặn 02 vụ việc lừa đảo qua mạng,
+                bảo vệ được tài sản lớn cho người dân.
+              </div>
+            </div>
+            <div class="news">
+              <img src="./picture/ngan98.png" />
+              <div>
+                <h3>
+                  Hưng Yên: Khởi tố 02 bị can về tội “Vi phạm quy định về an
+                  toàn thực phẩm”
+                </h3>
+                ơ quan Cảnh sát điều tra Công an tỉnh Hưng Yên vừa ra Quyết định
+                khởi tố vụ án, khởi tố bị can đối với Bàng Quang, sinh năm 1984
+                và vợ là Ngân, sinh năm 1998, cùng trú thôn Thanh Hóa
+              </div>
+            </div>
+            <div class="news">
+              <img src="./picture/binhgold.png" />
+              <div>
+                <h3>
+                  Nghệ An: Công an xã Đại Đồng ngăn chặn Trộm cắp thành công
+                </h3>
+                Đối tượng Vũ Xuân Bình (tức Rapper Bình 'Gold') khai với cơ quan
+                Công an là, sau khi hỏi vay tài xế taxi 30 ngàn đồng không được,
+                Bình đã túm cổ áo, đạp vào ghế lái và đe dọa tài xế này.
+              </div>
+            </div>
+            <div class="news">
+              <img src="./picture/thanh.png" />
+              <div>
+                <h3>Đồng Tháp : Đối tượng bắt cóc hiếp dâm bé trai</h3>
+                Tại cơ quan công an, đối tượng L.T.T đã thừa nhận toàn bộ hành
+                vi phạm tội của mình đối với cháu N.T.Q.B Hiện công an đang tiếp
+                tục điều tra, củng cố hồ sơ xử lý theo quy định của pháp luật.
+              </div>
+            </div>
+            <div class="news">
+              <img src="./picture/luongbangquang.png" />
+              <div>
+                <h3>
+                  Phòng Cảnh sát kinh tế Công an TP Hồ Chí Minh đã ra các quyết
+                  định khởi tố và lệnh bắt tạm giam đối với các bị can
+                </h3>
+                Tối 23/10, Cơ quan Cảnh sát điều tra Công an TP Hồ Chí Minh cho
+                biết đã ra Quyết định khởi tố bị can đối với Lương Bằng Quang và
+                Võ Thị Ngọc Ngân về tội “Đưa hối lộ”; Lê Sỹ Cường về tội “Môi
+                giới hối lộ”, đồng thời thi hành Lệnh bắt tạm giam đối với Lương
+                Bằng Quang và Lê Sỹ Cường.
+              </div>
+            </div>
+            <div class="news">
+              <img src="./picture/ltt.png" />
+              <div>
+                <h3>
+                  Cảnh giác với hành vi lợi dụng các ứng dụng vay tiền online để
+                  chiếm đoạt tài sản
+                </h3>
+                Đầu tháng 11/2025, Công an tỉnh Thái Nguyên nhận được tin báo tố
+                giác tội phạm của nhiều công dân về việc tài khoản cá nhân phát
+                sinh khoản tiền vay từ các ứng dụng vay tiền online mà bản thân
+                không hề biết. Theo các bị hại này cho biết, trước đó, họ đã
+                từng được một người tên Thủy, trú tại phường Tích Lương, tỉnh
+                Thái Nguyên hướng dẫn cài đặt một số ứng dụng trên điện thoại di
+                động.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <aside class="ttmoi">
+          <h2>TIN TỨC MỚI NHẤT</h2>
+          <img src="./picture/langson.png" />
+          <h3>Khởi tố vụ án tai nạn giao thông nghiêm trọng tại Lạng Sơn</h3>
+          <h2>QUAN TÂM NHẤT</h2>
+          <hr />
+          <img src="./picture/tranthihuong.png" alt="" />
+          <h3>
+            Bà Trần Thị Thanh Hương tiếp tục giữ chức Chủ tịch Ủy ban MTTQ Việt
+            Nam tỉnh An Giang
+          </h3>
+        </aside>
+      </main>
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-col">
+            <h3>Về Chúng Tôi</h3>
+            <p>
+              Trang tin pháp luật – cập nhật nhanh, chính xác và trung thực.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Liên Hệ</h3>
+            <p>Email: contact@phapluat.vn</p>
+            <p>Hotline: 0123 456 789</p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Theo Dõi</h3>
+            <p>Facebook | YouTube | Zalo</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          © 2025 - Trang Pháp Luật. All rights reserved.
+        </div>
+      </footer>
+    </body>
+  </html>
+</html>
